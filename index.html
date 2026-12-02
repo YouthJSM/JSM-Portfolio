@@ -2,55 +2,79 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<<<<<<< HEAD
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julieta Samson Mondlane | Mining Engineering Student and Developer</title>
+<meta name="description" content="Portfolio of Julieta Samson Mondlane, first-year BEng Tech Mining Engineering student at the University of Johannesburg who builds AI and web tools and loves mathematics.">
+=======
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Julieta Samson Mondlane | Mining Engineering Student</title>
 <meta name="description" content="Portfolio of Julieta Samson Mondlane, first-year BEng Tech Mining Engineering student at the University of Johannesburg, mathematics enthusiast, and UJ Women in Mining representative.">
 
+>>>>>>> 137e9e98cb7467c1b3ad3d87e4ee8bdf405d00e6
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { crimson: { DEFAULT:'#A50F2D', deep:'#7A0B21', soft:'#FBEEF0' }, ink:'#1C1416' },
+  fontFamily: {
+    display:['"Bricolage Grotesque"','system-ui','sans-serif'],
+    sans:['"IBM Plex Sans"','system-ui','sans-serif'],
+    mono:['"IBM Plex Mono"','ui-monospace','monospace'] } } } };
+</script>
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-
+<body class="bg-white text-ink font-sans antialiased">
 <a class="skip-link" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
-<!-- ============ CORE-SAMPLE RULER (scroll progress, desktop only) ============ -->
+<!-- Core-sample ruler: desktop only -->
 <nav class="ruler" aria-label="Page sections">
-  <div class="ruler-track">
-    <div class="ruler-fill" id="rulerFill"></div>
-  </div>
+  <div class="ruler-track"><div class="ruler-fill" id="rulerFill"></div></div>
   <ul class="ruler-list">
-    <li><a href="#home" data-section="home"><span class="ruler-depth">0.0 M</span><span class="ruler-name">Surface</span></a></li>
-    <li><a href="#about" data-section="about"><span class="ruler-depth">1</span><span class="ruler-name">Topsoil</span></a></li>
-    <li><a href="#education" data-section="education"><span class="ruler-depth">2</span><span class="ruler-name">Sandstone</span></a></li>
-    <li><a href="#certificates" data-section="certificates"><span class="ruler-depth">3</span><span class="ruler-name">Limestone</span></a></li>
-    <li><a href="#projects" data-section="projects"><span class="ruler-depth">4</span><span class="ruler-name">Quartzite</span></a></li>
-    <li><a href="#support" data-section="support"><span class="ruler-depth">5</span><span class="ruler-name">Ore Vein</span></a></li>
-    <li><a href="#contact" data-section="contact"><span class="ruler-depth">6</span><span class="ruler-name">Bedrock</span></a></li>
+    <li><a href="#home" data-section="home"><span>0 m</span>Surface</a></li>
+    <li><a href="#about" data-section="about"><span>10 m</span>Topsoil</a></li>
+    <li><a href="#math" data-section="math"><span>25 m</span>Sandstone</a></li>
+    <li><a href="#learning" data-section="learning"><span>50 m</span>Limestone</a></li>
+    <li><a href="#projects" data-section="projects"><span>100 m</span>Quartzite</a></li>
+    <li><a href="#support" data-section="support"><span>150 m</span>Ore vein</a></li>
+    <li><a href="#contact" data-section="contact"><span>200 m</span>Bedrock</a></li>
   </ul>
 </nav>
 
-<!-- ============ HEADER ============ -->
-<header class="site-header">
-  <a class="logo" href="#home">JSM</a>
-  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
-    <span></span><span></span><span></span>
-    <span class="sr-only">Open menu</span>
-  </button>
-  <nav class="site-nav" id="siteNav">
-    <a href="#about">About</a>
-    <a href="#education">Education</a>
-    <a href="#certificates">Certificates</a>
-    <a href="#projects">Projects</a>
-    <a href="#support">Support</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-ink/10">
+  <div class="mx-auto max-w-6xl px-5 h-16 flex items-center justify-between">
+    <a href="#home" class="font-display font-extrabold text-xl tracking-tight">JSM</a>
+    <button id="navToggle" class="md:hidden p-2 -mr-2" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu">
+      <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h20M3 13h20M3 19h20"/></svg>
+    </button>
+    <nav id="siteNav" class="site-nav" aria-label="Main">
+      <a href="#about">About</a><a href="#math">Maths</a><a href="#learning">Education</a>
+      <a href="#projects">Projects</a><a href="#support">Support</a>
+      <a href="#contact" class="text-crimson font-semibold">Contact</a>
+    </nav>
+  </div>
 </header>
 
 <main id="main">
 
+<<<<<<< HEAD
+<!-- HERO -->
+<section id="home" class="stratum hero">
+  <div class="shell grid lg:grid-cols-12 gap-10 items-center py-12 md:py-20">
+    <div class="lg:col-span-7 rise">
+      <p class="pill"><span class="h-2 w-2 rounded-full bg-crimson"></span>Open to bursaries, sponsorship and internships</p>
+      <h1 class="font-display font-extrabold text-[2.6rem] sm:text-6xl xl:text-7xl leading-[0.98] tracking-tight mt-6">
+        Mining engineer in training. Developer by hand. Maths by heart.
+      </h1>
+      <p class="mt-6 font-display font-bold text-2xl sm:text-3xl text-crimson" aria-live="off">I build <span id="rotator">AI chatbots</span><span class="caret" aria-hidden="true"></span></p>
+      <p class="mt-4 text-lg text-ink/75 max-w-xl leading-relaxed">I'm Julieta, a BEng Tech Mining Engineering student at the University of Johannesburg. I build software and AI tools, I love maths, and I use all three the way an engineer does: start from the constraints, work the logic through, ship something that holds up.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#projects" class="btn-primary">See my projects</a>
+        <a href="#support" class="btn-ghost">Sponsor my studies</a>
+=======
   <!-- ============ HERO ============ -->
   <section class="stratum stratum--dark" id="home">
     <div class="strata-lines" aria-hidden="true"></div>
@@ -64,15 +88,35 @@
         <span>BEng Tech Mining Engineering</span>
         <span class="divider" aria-hidden="true"></span>
         <span>Open to hybrid / remote work</span>
+>>>>>>> 137e9e98cb7467c1b3ad3d87e4ee8bdf405d00e6
       </div>
-      <div class="hero-actions">
-        <a class="btn btn--primary" href="#support">Sponsor my studies</a>
-        <a class="btn btn--ghost" href="#contact">Hire / collaborate</a>
-      </div>
-      <p class="hero-more"><a href="#projects">See my work ↓</a></p>
+      <dl class="mt-10 grid grid-cols-3 gap-4 max-w-lg">
+        <div class="stat"><dt>University</dt><dd>UJ, APK</dd></div>
+        <div class="stat"><dt>Degree</dt><dd>BEng Tech Mining</dd></div>
+        <div class="stat"><dt>Live projects</dt><dd data-count="6">6</dd></div>
+      </dl>
     </div>
-  </section>
+    <figure class="lg:col-span-5 rise delay relative max-w-sm sm:max-w-md mx-auto lg:max-w-none w-full">
+      <div class="absolute -top-4 -right-4 h-full w-full bg-crimson rounded-3xl" aria-hidden="true"></div>
+      <img src="helmet.jpg" width="893" height="1600" alt="A weathered miner's helmet lying on coal with its headlamp glowing amber" class="relative rounded-3xl w-full aspect-[4/5] object-cover shadow-xl">
+      <figcaption class="relative mt-5 text-sm text-ink/60">The lamp stays on. That is the job.</figcaption>
+    </figure>
+  </div>
+</section>
 
+<<<<<<< HEAD
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Mining Engineering</span><span>JavaScript</span><span>AI agents</span><span>Mathematics</span><span>Avalanche C-Chain</span><span>Responsive web</span><span>Prompt engineering</span><span>Mine rehabilitation</span><span>Tutoring</span><span>Mining Engineering</span><span>JavaScript</span><span>AI agents</span><span>Mathematics</span><span>Avalanche C-Chain</span><span>Responsive web</span><span>Prompt engineering</span><span>Mine rehabilitation</span><span>Tutoring</span></div></div>
+
+<!-- ABOUT -->
+<section id="about" class="stratum">
+  <div class="shell grid lg:grid-cols-12 gap-12 py-section">
+    <div class="lg:col-span-7">
+      <p class="level">Topsoil</p>
+      <h2 class="h2">About me</h2>
+      <div class="mt-6 space-y-5 text-lg leading-relaxed text-ink/80 max-w-2xl">
+        <p>I study mining engineering because I want to work where the ground, the numbers and the technology meet. Alongside my degree I teach myself to build: chatbots, websites and a blockchain plan for rehabilitating old mine land.</p>
+        <p>I represented UJ internationally as its Women in Mining (WiM) international representative, tutor Geography at my former high school, KwaMahlobo Secondary School, where I was the Class of 2024 top achiever, and run Brilha, my own tutoring and marking service. Outside class, I dance and feed my brain with some board games.</p>
+=======
   <!-- ============ ABOUT ============ -->
   <section class="stratum stratum--light" id="about">
     <div class="wrap">
@@ -99,8 +143,22 @@
             <li>Former School President, Esiyalwini Junior Secondary School</li>
           </ul>
         </div>
+>>>>>>> 137e9e98cb7467c1b3ad3d87e4ee8bdf405d00e6
       </div>
+      <h3 class="mt-8 font-display font-bold text-xl">Languages</h3>
+      <ul class="chips mt-3"><li>English</li><li>Portuguese</li><li>IsiZulu</li><li>Tsonga</li></ul>
     </div>
+<<<<<<< HEAD
+    <div class="lg:col-span-5">
+      <h3 class="font-display font-bold text-xl mb-5">Experience and leadership</h3>
+      <ol class="space-y-6 border-l-2 border-crimson pl-6">
+        <li class="job"><time>2026</time><h4>UJ Women in Mining, International Representative 2026</h4></li>
+        <li class="job"><time>2025 to now</time><h4>Founder, Brilha</h4><p>Tutoring and marking service.</p></li>
+        <li class="job"><time>2025 to now</time><h4>Geography Academic Tutor</h4><p>KwaMahlobo Secondary School. Support learners in class and revision sessions.</p></li>
+        <li class="job"><time>2025</time><h4>Sales Agent, COMM</h4><p>Customer support, promotion and sales.</p></li>
+        <li class="job"><time>2024</time><h4>Top Achiever</h4><p>KwaMahlobo Secondary School.</p></li>
+      </ol>
+=======
   </section>
 
   <!-- ============ EDUCATION ============ -->
@@ -165,9 +223,48 @@
         </div>
         <p class="skills-footnote">The quantitative and engineering fundamentals come from my BEng coursework; the discrete math and logic come from self-directed study I've done alongside it — <em>Book of Proof</em>, <em>Naive Set Theory</em>.</p>
       </div>
+>>>>>>> 137e9e98cb7467c1b3ad3d87e4ee8bdf405d00e6
     </div>
-  </section>
+  </div>
+</section>
 
+<<<<<<< HEAD
+<!-- MATHS -->
+<section id="math" class="stratum bg-crimson-soft/70">
+  <div class="shell grid lg:grid-cols-2 gap-12 items-start py-section">
+    <div>
+      <p class="level">Sandstone</p>
+      <h2 class="h2">Maths is how I read the world</h2>
+      <p class="mt-4 text-lg text-ink/75 leading-relaxed max-w-xl">I'm a fan of everyones favourite subject. Euler and Ramanujan are the proof I keep coming back to. Day to day, it's the habit of saying "Nossa! Math is beautiful"</p>
+      <ul class="mt-8 space-y-5 max-w-xl">
+        <li class="math-item"><span class="math-sym" aria-hidden="true">V = l × w × h</span><div><strong>In mining</strong><p>Volume and density turn a block of rock into tonnes. Try it in the calculator.</p></div></li>
+        <li class="math-item"><span class="math-sym" aria-hidden="true">O(n log n)</span><div><strong>In code</strong><p>I think about how an algorithm grows before I write it, so my tools stay fast as users grow.</p></div></li>
+        <li class="math-item"><span class="math-sym" aria-hidden="true">A(1+r)ⁿ</span><div><strong>In daily life</strong><p>Budgeting, saving for fees and planning my week are small models with real inputs.</p></div></li>
+        <li class="math-item"><span class="math-sym" aria-hidden="true">∴</span><div><strong>In tutoring</strong><p>I show why each step follows from the last, never just that it does.</p></div></li>
+      </ul>
+      <p class="mt-6 text-sm text-ink/65 max-w-xl">Self-study alongside my degree: <em>Mathematical Reasoning.</em></p>
+    </div>
+    <div class="calc">
+      <h3 class="font-display font-bold text-2xl">Orebody tonnage calculator</h3>
+      <p class="text-sm text-ink/65 mt-1">Tonnes = length × width × thickness × density</p>
+      <div class="grid grid-cols-2 gap-4 mt-6">
+        <label class="field">Length (m)<input type="number" id="len" value="200" min="0" inputmode="decimal"></label>
+        <label class="field">Width (m)<input type="number" id="wid" value="100" min="0" inputmode="decimal"></label>
+        <label class="field">Thickness (m)<input type="number" id="thk" value="3" min="0" step="0.1" inputmode="decimal"></label>
+        <label class="field">Material
+          <select id="mat">
+            <option value="1.4">Coal (1.4 t/m³)</option>
+            <option value="2.7">Gold ore (2.7 t/m³)</option>
+            <option value="3.5">Iron ore (3.5 t/m³)</option>
+            <option value="2.6">Granite (2.6 t/m³)</option>
+          </select>
+        </label>
+      </div>
+      <div class="mt-6 rounded-2xl bg-crimson text-white p-5" aria-live="polite">
+        <p class="text-sm opacity-90">Estimated mass</p>
+        <p class="font-display font-extrabold text-4xl mt-1"><span id="tonnes">84 000</span> t</p>
+        <p class="text-sm opacity-90 mt-2">Volume: <span id="vol">60 000</span> m³</p>
+=======
   <!-- ============ CERTIFICATES ============ -->
   <section class="stratum stratum--light" id="certificates">
     <div class="wrap">
@@ -339,62 +436,208 @@
       <div class="hero-actions">
         <a class="btn btn--primary" href="#contact">Get in touch</a>
         <a class="btn btn--ghost" href="Julieta-Samson-Mondlane-CV.pdf" target="_blank" rel="noopener">Download my CV</a>
+>>>>>>> 137e9e98cb7467c1b3ad3d87e4ee8bdf405d00e6
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ============ CONTACT ============ -->
-  <section class="stratum stratum--dark" id="contact">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>Contact</h2>
-        <p class="annotation">bedrock — where everything rests</p>
-      </div>
-      <div class="contact-grid">
-        <form class="contact-form" id="contactForm" action="https://formspree.io/f/xrpgyeon" method="POST">
-          <!-- Julieta: sign up at formspree.io, create a form, and replace YOUR_FORM_ID above with the ID it gives you -->
-          <label for="name">Name</label>
-          <input type="text" id="name" name="name" required>
+<!-- EDUCATION, SKILLS, CERTIFICATES -->
+<section id="learning" class="stratum">
+  <div class="shell py-section">
+    <p class="level">Limestone</p>
+    <h2 class="h2">Education, skills and certificates</h2>
 
-          <label for="email">Email</label>
-          <input type="email" id="email" name="email" required>
+    <div class="mt-10 grid md:grid-cols-2 gap-6">
+      <article class="card border-l-8 border-l-crimson">
+        <span class="tag tag-next">In progress</span>
+        <h3 class="card-title mt-3">BEng Tech Mining Engineering</h3>
+        <p class="text-sm font-semibold text-crimson-deep mt-1">University of Johannesburg, Faculty of Engineering and the Built Environment</p>
+        <p class="card-text">2026 UJ Women in Mining International Representative.</p>
+      </article>
+      <article class="card">
+        <span class="tag tag-live">Completed</span>
+        <h3 class="card-title mt-3">Grade 12 (National Senior Certificate), 2024</h3>
+        <p class="text-sm font-semibold text-crimson-deep mt-1">KwaMahlobo Secondary School</p>
+        <p class="card-text">English, Life Sciences, isiZulu, Geography, Mathematics and Physical Science. Top achiever.</p>
+      </article>
+    </div>
 
-          <label for="organisation">Organisation <span class="optional">(optional)</span></label>
-          <input type="text" id="organisation" name="organisation">
+    <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="skill"><h3>Web and code</h3><p>HTML, CSS, JavaScript, responsive design, Git and GitHub</p></div>
+      <div class="skill"><h3>AI and blockchain</h3><p>LLM APIs, prompt engineering, agent prototyping, Google AI Studio, Avalanche C-Chain</p></div>
+      <div class="skill"><h3>Maths and analysis</h3><p>Calculus, engineering mathematics, proof-based maths, discrete maths and logic</p></div>
+      <div class="skill"><h3>Engineering</h3><p>Engineering physics and mechanics, technical drawing, AutoCAD, Excel, mining legislation</p></div>
+    </div>
 
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="5" required></textarea>
+    <ul class="mt-12 grid md:grid-cols-3 gap-4 text-sm">
+      <li class="cert"><time>September 2026</time><strong>Knovel and Engineering Village Training</strong>Elsevier Researcher Academy, University of KwaZulu-Natal. Part of the 2026 SA Engineering Competition.</li>
+      <li class="cert"><time>March 2026</time><strong>Legacy Responsive Web Design V8</strong>freeCodeCamp Developer Certification, about 300 hours.</li>
+      <li class="cert"><time>December 2025</time><strong>Startup School: Prompt to Prototype</strong>Google for Startups.</li>
+    </ul>
+  </div>
+</section>
 
-          <button type="submit" class="btn btn--primary">Send message</button>
-          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-        </form>
+<!-- PROJECTS -->
+<section id="projects" class="stratum bg-crimson-soft/70">
+  <div class="shell py-section">
+    <p class="level">Quartzite</p>
+    <h2 class="h2">Projects</h2>
+    <p class="mt-3 text-ink/70 max-w-xl">Each one starts with a problem I have seen up close.</p>
 
-        <div class="contact-direct">
-          <h3>Direct</h3>
-          <ul class="plain-list">
-            <li><a href="mailto:225274905@student.uj.ac.za">225274905@student.uj.ac.za</a> <span class="optional">(university)</span></li>
-            <li><a href="mailto:samissonejulieta@gmail.com">samissonejulieta@gmail.com</a> <span class="optional">(personal)</span></li>
-            <li><a href="Julieta-Samson-Mondlane-CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a></li>
+    <div class="mt-12 space-y-16 md:space-y-24">
+      <article class="project">
+        <div class="project-text">
+          <span class="tag tag-live">Live</span>
+          <h3 class="card-title mt-3">AI-llegal</h3>
+          <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>LLM APIs</li></ul>
+          <ul class="impact">
+            <li><strong>Problem</strong>People coming to and staying in South Africa often can't get clear immigration guidance in their own language.</li>
+            <li><strong>Solution</strong>A chatbot with a full landing page that answers in English, Portuguese and isiZulu, built for Mozambican and South African communities.</li>
+            <li><strong>Impact</strong>Live and already fielding real questions from people navigating their status.</li>
           </ul>
-          <h3>Elsewhere</h3>
-          <ul class="plain-list">
-            <li><a href="https://www.linkedin.com/in/julieta-samson-mondlane" target="_blank" rel="noopener">LinkedIn</a></li>
-            <li><a href="https://github.com/Youthjsm" target="_blank" rel="noopener">GitHub — Youthjsm</a></li>
-            <li><a href="https://instagram.com/Jescamondlane" target="_blank" rel="noopener">Instagram — @Jescamondlane</a></li>
-            <li><a href="https://facebook.com/Jescamondlane" target="_blank" rel="noopener">Facebook — Jescamondlane</a></li>
+          <div class="card-links"><a href="https://ai-llegal.vercel.app" target="_blank" rel="noopener">Visit site</a><a href="https://github.com/YouthJSM/ai-llegal" target="_blank" rel="noopener">View code</a></div>
+        </div>
+        <div class="shot-col"><img class="shot" src="ai-llegal.jpg" width="640" height="1387" loading="lazy" alt="AI-llegal home screen on a phone: Navigate SA and Moz immigration, with English, Portuguese and isiZulu options"></div>
+      </article>
+
+      <article class="project flip">
+        <div class="project-text">
+          <span class="tag tag-live">Live</span>
+          <h3 class="card-title mt-3">Brilha</h3>
+          <ul class="chips"><li>HTML</li><li>CSS</li><li>GitHub Pages</li></ul>
+          <ul class="impact">
+            <li><strong>Problem</strong>Learners need affordable, consistent help, and teachers need marking done well.</li>
+            <li><strong>Solution</strong>Online tutoring in Geography, Mathematics and Physics on Microsoft Teams (R150 a month for all three, first session free), plus paper marking with clear feedback.</li>
+            <li><strong>Impact</strong>I founded it in 2025 and built its website and printed flyer myself.</li>
+          </ul>
+          <div class="card-links"><a href="https://youthjsm.github.io/Brilha" target="_blank" rel="noopener">Visit site</a></div>
+        </div>
+        <div class="shot-col"><img class="shot" src="brilha.jpg" width="800" height="1131" loading="lazy" alt="Brilha flyer: tutoring for learners, marking for teachers, with prices and lesson times"></div>
+      </article>
+
+      <article class="project">
+        <div class="project-text">
+          <span class="tag tag-next">In progress</span>
+          <h3 class="card-title mt-3">Prova</h3>
+          <ul class="chips"><li>Web app</li><li>Student platform</li></ul>
+          <ul class="impact">
+            <li><strong>Problem</strong>Mining Engineering past papers, formula sheets and tutorial tests are scattered across WhatsApp groups.</li>
+            <li><strong>Solution</strong>A student-to-student sharing app organised by module, with browse, upload, profile and admin screens.</li>
+            <li><strong>Impact</strong>One reliable place to study from, built by a student who needs it.</li>
           </ul>
         </div>
+        <div class="shot-col"><img class="shot" src="prova.jpg" width="640" height="1118" loading="lazy" alt="Prova app on a phone showing Mining Engineering modules and an Upload a paper button"></div>
+      </article>
+    </div>
+
+    <h3 class="font-display font-bold text-2xl mt-20 mb-6">More builds</h3>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <article class="card">
+        <span class="tag tag-next">Upcoming</span>
+        <h4 class="card-title mt-3">West Rand Mine Rehabilitation</h4>
+        <p class="card-text">Blockchain on the Avalanche C-Chain to track and fund the rehabilitation of abandoned mine land at Durban Deep, Roodepoort.</p>
+      </article>
+      <article class="card">
+        <span class="tag tag-live">Live</span>
+        <h4 class="card-title mt-3">SkillsKasi</h4>
+        <p class="card-text">A skills guide pointing Soweto youth to opportunities, built in Google AI Studio for the DevFest Johannesburg 2026 hackathon.</p>
+        <div class="card-links"><a href="https://skillskasi-soweto-youth-skills-guide.ai.studio" target="_blank" rel="noopener">Visit app</a></div>
+      </article>
+      <article class="card">
+        <span class="tag tag-live">Live</span>
+        <h4 class="card-title mt-3">Study Techniques</h4>
+        <p class="card-text">A resource site of study methods I've actually used, organised so other students can find what fits them.</p>
+        <div class="card-links"><a href="https://youthjsm.github.io/study-techniques/" target="_blank" rel="noopener">Visit site</a></div>
+      </article>
+      <article class="card">
+        <span class="tag tag-live">Live</span>
+        <h4 class="card-title mt-3">You Raise Me Up Dashboard</h4>
+        <p class="card-text">An interactive dashboard giving Christians and people exploring the faith one place to return to.</p>
+        <div class="card-links"><a href="https://you-raise-me-up-dashboard.netlify.app/" target="_blank" rel="noopener">Visit site</a></div>
+      </article>
+      <article class="card">
+        <span class="tag tag-live">Live</span>
+        <h4 class="card-title mt-3">Demon Slayer Site</h4>
+        <p class="card-text">A fan page in plain HTML and CSS, built to practise visual design without any pressure to be useful.</p>
+        <div class="card-links"><a href="https://youthjsm.github.io/Demon-slayer-site/" target="_blank" rel="noopener">Visit site</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SUPPORT -->
+<section id="support" class="stratum bg-crimson text-white">
+  <div class="shell py-section">
+    <p class="level !text-white/80">Ore vein</p>
+    <h2 class="h2">Why I'm looking for support</h2>
+    <p class="mt-4 text-lg text-white/90 max-w-2xl leading-relaxed">I'm one year into a mining engineering degree and I want to finish it as an engineer who can also build the digital tools mining needs. Here is the plan, and what support would cover.</p>
+    <div class="grid md:grid-cols-3 gap-5 mt-10">
+      <div class="step"><h3>Now</h3><p>Complete my BEng Tech Mining Engineering at the University of Johannesburg.</p></div>
+      <div class="step"><h3>Next</h3><p>Vacation work and internships where I apply digital skills to mining operations.</p></div>
+      <div class="step"><h3>Then</h3><p>Build tools for mining and rehabilitation, like the West Rand project.</p></div>
+    </div>
+    <p class="mt-10 font-semibold">Funding would cover:</p>
+    <ul class="mt-3 space-y-2 list-disc pl-5 max-w-2xl text-white/90">
+      <li>Tuition fees for my BEng Tech Mining Engineering degree</li>
+      <li>Textbooks and learning technology</li>
+      <li>Travel and costs for competitions and training, like the 2026 SA Engineering Competition</li>
+    </ul>
+    <p class="mt-6 text-white/90 max-w-2xl">A bursary, mentorship, vacation work or direct sponsorship all help.</p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a class="btn-light" href="#contact">Get in touch</a>
+      <a class="btn-outline-light" href="Julieta-Samson-Mondlane-CV.pdf" target="_blank" rel="noopener">Download my CV</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="stratum">
+  <div class="shell py-section">
+    <p class="level">Bedrock</p>
+    <h2 class="h2">Let's build something that lasts</h2>
+    <div class="mt-10 grid lg:grid-cols-2 gap-12">
+      <form class="contact-form" id="contactForm" action="https://formspree.io/f/xrpgyeon" method="POST">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" autocomplete="name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+        <label for="organisation">Organisation <span class="text-ink/50 font-normal">(optional)</span></label>
+        <input type="text" id="organisation" name="organisation">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <button type="submit" class="btn-primary mt-2">Send message</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+      <div>
+        <h3 class="font-display font-bold text-xl">Direct</h3>
+        <ul class="links">
+          <li><a href="mailto:225274905@student.uj.ac.za">225274905@student.uj.ac.za</a> <span>Student Email</span></li>
+          <li><a href="mailto:samissonejulieta@gmail.com">samissonejulieta@gmail.com</a> <span>personal</span></li>
+          <li><a href="Julieta-Samson-Mondlane-CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a></li>
+        </ul>
+        <h3 class="font-display font-bold text-xl mt-8">Elsewhere</h3>
+        <ul class="links">
+          <li><a href="https://www.linkedin.com/in/julieta-samson-mondlane-68a3a6260" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/YouthJSM" target="_blank" rel="noopener">GitHub: YouthJSM</a></li>
+          <li><a href="https://instagram.com/Jescamondlane" target="_blank" rel="noopener">Instagram: @Jescamondlane</a></li>
+          <li><a href="https://facebook.com/Jescamondlane" target="_blank" rel="noopener">Facebook: Jescamondlane</a></li>
+        </ul>
       </div>
     </div>
-  </section>
-
+  </div>
+</section>
 </main>
 
+<<<<<<< HEAD
+<footer class="site-footer border-t border-ink/10 py-8 text-center text-sm text-ink/60">
+  <p>&copy; <span id="year">2026</span> Julieta Samson Mondlane. All rights reserved.</p>
+=======
 <footer class="site-footer">
   <p> &copy;<span id="year"></span> Julieta Samson Mondlane </p>
  
+>>>>>>> 137e9e98cb7467c1b3ad3d87e4ee8bdf405d00e6
 </footer>
-
 <script src="script.js"></script>
 </body>
 </html>
