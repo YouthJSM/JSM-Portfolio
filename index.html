@@ -17,9 +17,10 @@ tailwind.config = { theme: { extend: {
     sans:['"IBM Plex Sans"','system-ui','sans-serif'],
     mono:['"IBM Plex Mono"','ui-monospace','monospace'] } } } };
 </script>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body class="bg-white text-ink font-sans antialiased">
+<script>try{if(localStorage.getItem("theme")!=="white")document.body.classList.add("theme-crimson")}catch(e){document.body.classList.add("theme-crimson")}</script>
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="progress" id="progress" aria-hidden="true"></div>
 
@@ -40,14 +41,17 @@ tailwind.config = { theme: { extend: {
 <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-ink/10">
   <div class="mx-auto max-w-6xl px-5 h-16 flex items-center justify-between">
     <a href="#home" class="font-display font-extrabold text-xl tracking-tight">JSM</a>
-    <button id="navToggle" class="md:hidden p-2 -mr-2" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu">
-      <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h20M3 13h20M3 19h20"/></svg>
-    </button>
     <nav id="siteNav" class="site-nav" aria-label="Main">
       <a href="#about">About</a><a href="#math">Maths</a><a href="#learning">Education</a>
       <a href="#projects">Projects</a><a href="#support">Support</a>
       <a href="#contact" class="text-crimson font-semibold">Contact</a>
     </nav>
+    <div class="flex items-center gap-3">
+      <button id="themeBtn" class="theme-btn" type="button">White theme</button>
+      <button id="navToggle" class="md:hidden p-2 -mr-2" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu">
+      <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h20M3 13h20M3 19h20"/></svg>
+    </button>
+    </div>
   </div>
 </header>
 
@@ -340,6 +344,6 @@ tailwind.config = { theme: { extend: {
 <footer class="site-footer border-t border-ink/10 py-8 text-center text-sm text-ink/60">
   <p>&copy; <span id="year">2026</span> Julieta Samson Mondlane. All rights reserved.</p>
 </footer>
-<script src="script.js"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>

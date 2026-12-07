@@ -210,3 +210,18 @@ if (!reduce) {
     });
   }
 }
+
+
+// Theme switch: crimson (default) or white
+const themeBtn = document.getElementById('themeBtn');
+function syncTheme() {
+  const on = document.body.classList.contains('theme-crimson');
+  themeBtn.textContent = on ? 'White theme' : 'Crimson theme';
+  themeBtn.setAttribute('aria-label', on ? 'Switch to white theme' : 'Switch to crimson theme');
+}
+themeBtn.addEventListener('click', () => {
+  const on = document.body.classList.toggle('theme-crimson');
+  try { localStorage.setItem('theme', on ? 'crimson' : 'white'); } catch (e) {}
+  syncTheme();
+});
+syncTheme();
